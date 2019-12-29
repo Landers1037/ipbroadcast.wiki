@@ -9,4 +9,3 @@ Welcome to the ipbroadcast wiki!
 * ElementUI
 * Bootstrap
 <br>
-**Landers 华中科技大学**
