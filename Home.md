@@ -20,3 +20,8 @@ Welcome to the ipbroadcast wiki!
 解决：所有的用户登录和用户操作都在flask完成，使用Flask-login完成用户的认证和cookie的管理。当vue发送请求到flask并登录成功后，登录状态会一直保留直到手动登出，flask检测到用户登录后会自动向后台硬件服务器发送用户认证请求，并且每隔1min发送一次保持连接。<br>
 &emsp;&emsp;用户登录和硬件用户登录操作实现分离，当网页用户认证不通过时，flask不会向硬件服务器发送认证请求。
 
+## 进展报告2020.1.13
+Flask-Restful的api设计是无状态的，也就是说使用Flask-login的方法保存用户状态来完成登录已经不能使用，于是使用token验证方式登录
+### 思路
+自定义一个Auth脚本，生成token后在每次的api请求header里添加token数据，后台进行验证。对于每次请求通过后才允许访问api
+### 实现
