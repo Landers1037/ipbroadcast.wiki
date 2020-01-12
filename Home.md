@@ -25,3 +25,5 @@ Flask-Restful的api设计是无状态的，也就是说使用Flask-login的方�
 ### 思路
 自定义一个Auth脚本，生成token后在每次的api请求header里添加token数据，后台进行验证。对于每次请求通过后才允许访问api
 ### 实现
+[axios跨域](http://lrenj.top/blog/post/vue-flask1/)
+[使用token验证登录](http://lrenj.top/blog/post/vue-flask2/)
